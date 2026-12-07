@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-vendors?style=flat-square)](LICENSE.md)
+
 Vendor register under the US state privacy laws for [Laravel for Go](https://go.laravel.com): the processors and third parties you disclose personal data to, the controller-processor contract terms every state requires (e.g. Va. Code §59.1-579(B)), periodic reviews and offboarding. `Issues` tells what each vendor still owes.
 
 Go port of [jeffersongoncalves/laravel-us-privacy-vendors](https://github.com/jeffersongoncalves/laravel-us-privacy-vendors).
